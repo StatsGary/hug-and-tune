@@ -13,7 +13,7 @@ Each notebook is a self-contained tutorial. It explains every step, evaluates th
 
 ## Running a notebook
 
-1. Click **Open in Colab**.
+1. Click **Open in Colab**. The notebooks are shared view-only, so choose *File → Save a copy in Drive* to get your own editable copy.
 2. Choose a GPU runtime: *Runtime → Change runtime type → T4 GPU*.
 3. Run the cells in order, or use *Runtime → Run all*.
 4. To publish to the Hub, add a Hugging Face **write** token to Colab Secrets as `HF_TOKEN`, then set `PUSH = True` in the final cell.
@@ -37,4 +37,4 @@ Add a row to the table above with the next number (`02`, `03`, …), a short des
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/FILE_ID)
 ```
 
-> Colab links to Drive files only open for other people if the notebook is shared as *Anyone with the link can view* (Share → General access).
+Then share the notebook as *Anyone with the link can view* (in Colab: **Share → General access → Anyone with the link**, role **Viewer**), so the badge works for everyone. All notebooks listed above are shared this way.

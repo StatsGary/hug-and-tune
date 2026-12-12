@@ -1,2 +1,39 @@
 # hug-and-tune
-HuggingFace Fine Tuning Projects
+
+Hugging Face fine-tuning projects: hands-on Google Colab tutorials that take a model from raw data to a documented, published checkpoint on the [Hugging Face Hub](https://huggingface.co/StatsGary).
+
+Each notebook is a self-contained tutorial. It explains every step, evaluates the model honestly against a baseline, and generates its own model card from the run's results.
+
+## Notebooks
+
+| # | Notebook | What it covers | Base model | Data | Hub model | Open |
+|---|---|---|---|---|---|---|
+| 01 | Sentence embedding fine-tuning | Contrastive fine-tuning with Multiple Negatives Ranking Loss. Evaluation as semantic search (NDCG@10, MRR@10, Accuracy@k), a leakage audit, paired bootstrap confidence intervals and an STS-B regression check | [`all-MiniLM-L6-v2`](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) | [AllNLI](https://huggingface.co/datasets/sentence-transformers/all-nli), [STS-B](https://huggingface.co/datasets/sentence-transformers/stsb) | Not yet published | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1d6H-Sdb9AXgmh5eCBxJg2CAFew7QnFes) |
+
+## Running a notebook
+
+1. Click **Open in Colab**.
+2. Choose a GPU runtime: *Runtime → Change runtime type → T4 GPU*.
+3. Run the cells in order, or use *Runtime → Run all*.
+4. To publish to the Hub, add a Hugging Face **write** token to Colab Secrets as `HF_TOKEN`, then set `PUSH = True` in the final cell.
+
+## Conventions
+
+Every notebook in this repo follows the same pattern:
+
+- **One configuration cell** near the top holds every setting you might change.
+- **Fixed random seeds**, with library versions and hardware recorded, so runs are reproducible.
+- **A baseline first.** The base model is scored before training, with the same code used afterwards.
+- **Separate data splits.** Training data fits the model, a dev split is used only for monitoring, and a test split gives the headline numbers, evaluated once.
+- **An auto-generated model card.** The README pushed to the Hub is filled in from the run's own `metrics.json`, so every number matches the published checkpoint.
+- **Public data only.** These are educational prototypes. Don't use private or patient data.
+
+## Adding a notebook
+
+Add a row to the table above with the next number (`02`, `03`, …), a short description, the base model, the datasets, the Hub repo once it's published, and the Colab link. To make a badge, replace `FILE_ID` in this snippet with the notebook's Drive ID:
+
+```markdown
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/FILE_ID)
+```
+
+> Colab links to Drive files only open for other people if the notebook is shared as *Anyone with the link can view* (Share → General access).

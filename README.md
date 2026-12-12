@@ -6,10 +6,10 @@ Each notebook is a self-contained tutorial. It explains every step, evaluates th
 
 ## Notebooks
 
-| # | Notebook | What it covers | Base model | Data | Hub model | Open |
+| # | Notebook | Published model (Hugging Face) | What it covers | Fine-tuned from | Data | Open |
 |---|---|---|---|---|---|---|
-| 01 | Sentence embedding fine-tuning | Contrastive fine-tuning with Multiple Negatives Ranking Loss. Evaluation as semantic search (NDCG@10, MRR@10, Accuracy@k), a leakage audit, paired bootstrap confidence intervals and an STS-B regression check | [`all-MiniLM-L6-v2`](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) | [AllNLI](https://huggingface.co/datasets/sentence-transformers/all-nli), [STS-B](https://huggingface.co/datasets/sentence-transformers/stsb) | Not yet published | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1d6H-Sdb9AXgmh5eCBxJg2CAFew7QnFes) |
-| 02 | Cross-encoder reranker | Retrieve-then-rerank: a bi-encoder fetches the top 20 and a cross-encoder reorders them. Binary cross-entropy with hard-negative mining, a three-way comparison (retriever only vs. base vs. fine-tuned reranker), hard-negative accuracy, paired bootstrap confidence intervals and an STS-B regression check | [`ms-marco-MiniLM-L-6-v2`](https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2) | [AllNLI](https://huggingface.co/datasets/sentence-transformers/all-nli) (pair-class), [STS-B](https://huggingface.co/datasets/sentence-transformers/stsb) | [`StatsGary/ms-marco-MiniLM-L6-v2-allnli-reranker`](https://huggingface.co/StatsGary/ms-marco-MiniLM-L6-v2-allnli-reranker) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1FIvrlsFg_utNe_YnqWOUYhzjZgW1icjK) |
+| 01 | Sentence embedding fine-tuning | [`StatsGary/all-MiniLM-L6-v2-allnli-mnrl`](https://huggingface.co/StatsGary/all-MiniLM-L6-v2-allnli-mnrl) | Contrastive fine-tuning with Multiple Negatives Ranking Loss. Evaluation as semantic search (NDCG@10, MRR@10, Accuracy@k), a leakage audit, paired bootstrap confidence intervals and an STS-B regression check | [`all-MiniLM-L6-v2`](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) | [AllNLI](https://huggingface.co/datasets/sentence-transformers/all-nli), [STS-B](https://huggingface.co/datasets/sentence-transformers/stsb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1d6H-Sdb9AXgmh5eCBxJg2CAFew7QnFes) |
+| 02 | Cross-encoder reranker | [`StatsGary/ms-marco-MiniLM-L6-v2-allnli-reranker`](https://huggingface.co/StatsGary/ms-marco-MiniLM-L6-v2-allnli-reranker) | Retrieve-then-rerank: a bi-encoder fetches the top 20 and a cross-encoder reorders them. Binary cross-entropy with hard-negative mining, a three-way comparison (retriever only vs. base vs. fine-tuned reranker), hard-negative accuracy, paired bootstrap confidence intervals and an STS-B regression check | [`ms-marco-MiniLM-L-6-v2`](https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2) | [AllNLI](https://huggingface.co/datasets/sentence-transformers/all-nli) (pair-class), [STS-B](https://huggingface.co/datasets/sentence-transformers/stsb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1FIvrlsFg_utNe_YnqWOUYhzjZgW1icjK) |
 
 ## Running a notebook
 
@@ -31,7 +31,7 @@ Every notebook in this repo follows the same pattern:
 
 ## Adding a notebook
 
-Add a row to the table above with the next number (`02`, `03`, …), a short description, the base model, the datasets, the Hub repo once it's published, and the Colab link. To make a badge, replace `FILE_ID` in this snippet with the notebook's Drive ID:
+Add a row to the table above with the next number (`03`, `04`, …), your published Hugging Face model (or *Not yet published*), a short description, the base model it was fine-tuned from, the datasets, and the Colab link. To make a badge, replace `FILE_ID` in this snippet with the notebook's Drive ID:
 
 ```markdown
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/FILE_ID)

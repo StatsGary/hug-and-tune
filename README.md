@@ -10,13 +10,14 @@ Each notebook is a self-contained tutorial. It explains every step, evaluates th
 |---|---|---|---|---|---|---|
 | 01 | Sentence embedding fine-tuning | [`StatsGary/all-MiniLM-L6-v2-allnli-mnrl`](https://huggingface.co/StatsGary/all-MiniLM-L6-v2-allnli-mnrl) | Contrastive fine-tuning with Multiple Negatives Ranking Loss. Evaluation as semantic search (NDCG@10, MRR@10, Accuracy@k), a leakage audit, paired bootstrap confidence intervals and an STS-B regression check | [`all-MiniLM-L6-v2`](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) | [AllNLI](https://huggingface.co/datasets/sentence-transformers/all-nli), [STS-B](https://huggingface.co/datasets/sentence-transformers/stsb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1d6H-Sdb9AXgmh5eCBxJg2CAFew7QnFes) |
 | 02 | Cross-encoder reranker | [`StatsGary/ms-marco-MiniLM-L6-v2-allnli-reranker`](https://huggingface.co/StatsGary/ms-marco-MiniLM-L6-v2-allnli-reranker) | Retrieve-then-rerank: a bi-encoder fetches the top 20 and a cross-encoder reorders them. Binary cross-entropy with hard-negative mining, a three-way comparison (retriever only vs. base vs. fine-tuned reranker), hard-negative accuracy, paired bootstrap confidence intervals and an STS-B regression check | [`ms-marco-MiniLM-L-6-v2`](https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2) | [AllNLI](https://huggingface.co/datasets/sentence-transformers/all-nli) (pair-class), [STS-B](https://huggingface.co/datasets/sentence-transformers/stsb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1FIvrlsFg_utNe_YnqWOUYhzjZgW1icjK) |
+| 03 | Structured JSON output (LoRA) | [`StatsGary/qwen2.5-0.5b-ticket-json-lora`](https://huggingface.co/StatsGary/qwen2.5-0.5b-ticket-json-lora) (LoRA adapter) | Teaching a small LLM to answer in a strict JSON schema with LoRA and TRL's `SFTTrainer`. Seeded synthetic data with held-out topics *and* phrasings, a leakage audit, a tested scorer (strict JSON, schema validity, exact match, per-field accuracy), an untuned baseline, paired bootstrap confidence intervals and a per-template error analysis | [`Qwen2.5-0.5B-Instruct`](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct) | Synthetic support tickets, generated in the notebook (no external data) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/13g_7nerwbckgMbQ9jKkShs4eMgKFt0nC) |
 
 ## Running a notebook
 
 1. Click **Open in Colab**. The notebooks are shared view-only, so choose *File → Save a copy in Drive* to get your own editable copy.
 2. Choose a GPU runtime: *Runtime → Change runtime type → T4 GPU*.
 3. Run the cells in order, or use *Runtime → Run all*.
-4. To publish to the Hub, add a Hugging Face **write** token to Colab Secrets as `HF_TOKEN`, then set `PUSH = True` in the final cell.
+4. To publish to the Hub, add a Hugging Face **write** token to Colab Secrets as `HF_TOKEN`, then set `PUSH = True` (the notebook says where: the final cell in 01 and 02, the configuration cell in 03).
 
 ## Conventions
 
@@ -31,7 +32,7 @@ Every notebook in this repo follows the same pattern:
 
 ## Adding a notebook
 
-Add a row to the table above with the next number (`03`, `04`, …), your published Hugging Face model (or *Not yet published*), a short description, the base model it was fine-tuned from, the datasets, and the Colab link. To make a badge, replace `FILE_ID` in this snippet with the notebook's Drive ID:
+Add a row to the table above with the next number (`04`, `05`, …), your published Hugging Face model (or *Not yet published*), a short description, the base model it was fine-tuned from, the datasets, and the Colab link. To make a badge, replace `FILE_ID` in this snippet with the notebook's Drive ID:
 
 ```markdown
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/FILE_ID)

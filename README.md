@@ -2,8 +2,6 @@
   <img src="assets/hug-and-tune-banner.png" alt="hug-and-tune: hands-on transformer fine-tuning" width="100%">
 </p>
 
-# hug-and-tune
-
 Hugging Face fine-tuning projects: hands-on Google Colab tutorials that take a model from raw data to a documented, published checkpoint on the [Hugging Face Hub](https://huggingface.co/StatsGary).
 
 Each notebook is a self-contained tutorial. It explains every step, evaluates the model honestly against a baseline, and generates its own model card from the run's results.

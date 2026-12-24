@@ -26,7 +26,7 @@ Each notebook is a self-contained tutorial. It explains every step, evaluates th
 
 A seven-part series on **post-training**: how a language model is taught to behave after pre-training, from copying examples (SFT) to learning from preferences (DPO), trial and error (PPO, RLOO, GRPO) and answer-time search. Every part uses the same small model, [Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct), so it runs on a free Colab T4, and tries each method on **several scenarios**, explained in plain English for readers with no machine-learning background. All parts share one set of 400 GSM8K test problems, so their results can be compared directly.
 
-Run the parts in order: PT-02 to PT-07 start from the model published by PT-01 (and PT-04, PT-06 also use PT-02's judge). PT-01 to PT-05 have been run end to end in Colab and their models published; PT-06 and PT-07 have been tested offline and are being run in Colab in turn, so expect this table to change as their models are published.
+Run the parts in order: PT-02 to PT-07 start from the model published by PT-01 (and PT-04, PT-06 also use PT-02's judge). PT-01 to PT-06 have been run end to end in Colab, and PT-01 to PT-05 have their models published (PT-06 trains nothing); PT-07 has been tested offline and is being run in Colab, so expect its row to change when its model is published.
 
 | # | Notebook | Published model (Hugging Face) | What it covers | Fine-tuned from | Data | Open |
 |---|---|---|---|---|---|---|

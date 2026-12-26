@@ -6,7 +6,7 @@ Hugging Face fine-tuning projects: hands-on Google Colab tutorials that take a m
 
 Each notebook is a self-contained tutorial. It explains every step, evaluates the model honestly against a baseline, and generates its own model card from the run's results.
 
-**Teaching slides.** Every tutorial has a PDF slide deck in [`slides/`](slides/) (the *Slides* column): what the notebook does, the ideas in plain English, the maths broken down term by term, simplified code, the real results with confidence intervals, honest limitations, and classroom exercises. They are written to be presented alongside the notebooks in a course.
+**Teaching slides.** Every tutorial has a PDF slide deck in [`slides/`](slides/) (the *Slides* column): what the notebook does, the ideas in plain English, the maths broken down term by term, simplified code, every evaluation metric explained with a worked example and the reason it was chosen, the real results with confidence intervals, honest limitations, and classroom exercises. They are written to be presented alongside the notebooks in a course.
 
 ## Notebooks
 

@@ -60,7 +60,7 @@ Every notebook in this repo follows the same pattern:
 
 ## Adding a notebook
 
-Add a row to the table above with the next number (`12`, `13`, …; or `PT-08`, … for the post-training series), your published Hugging Face model (or *Not yet published*), a short description, the base model it was fine-tuned from, the datasets, and the Colab link. To make a badge, replace `FILE_ID` in this snippet with the notebook's Drive ID:
+Add a row to the table above with the next number (`12`, `13`, …; or `PT-08`, … for the post-training series), your published Hugging Face model (or *Not yet published*), a short description, the base model it was fine-tuned from, the datasets, the Colab link, and a link to its slide deck in `slides/`. To make a badge, replace `FILE_ID` in this snippet with the notebook's Drive ID:
 
 ```markdown
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/FILE_ID)

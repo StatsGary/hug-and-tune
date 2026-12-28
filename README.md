@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hug-and-tune-banner.png" alt="hug-and-tune: hands-on transformer fine-tuning" width="100%">
+  <img src="assets/hug-and-tune-banner.png" alt="hug-and-tune: hands-on transformer fine-tuning" width="100%" height="100%">
 </p>
 
 Hugging Face fine-tuning projects: hands-on Google Colab tutorials that take a model from raw data to a documented, published checkpoint on the [Hugging Face Hub](https://huggingface.co/StatsGary).
